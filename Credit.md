@@ -1,9 +1,11 @@
-# Credit
+### Credit
 
-- farnfarn02 : Most of the code are done by me
+- farnfarn02 : creator of mod
 
-- Johnanater : Taked entity override code from Johnanater
+- Johnanater : code for overriding entity without edit it class
 
-- 2zqa : Some of code are from the original mod such as inventoryplayerutil.java
+- 2zqa : original mod
 
-- the dog#9005 : first bug reporter for this mod
+- the dog : report the first bug in the mod
+
+- Teddy novak : request soft obsidian feature (upcoming feature)
