@@ -1,6 +1,12 @@
-### Credit
+## Credit
 
-- farnfarn02 : creator of mod
+### main
+
+- farnfarn02 : myself 
+
+### misc
+
+- 2zqa : original mod
 
 - Johnanater : code for overriding entity without edit it class
 
