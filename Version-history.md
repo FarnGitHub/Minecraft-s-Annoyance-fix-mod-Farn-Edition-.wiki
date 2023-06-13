@@ -6,4 +6,5 @@
 - 1.1
 - 1.0.5
 - 1.0
+- Boat Prototype
 - Beta
