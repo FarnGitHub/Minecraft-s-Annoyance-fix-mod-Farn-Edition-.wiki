@@ -6,5 +6,4 @@
 - 1.1
 - 1.0.5
 - 1.0
-- Boat Prototype
-- Beta
+- [Beta (with Server Build And Boat Prototype )](https://github.com/FarnGitHub/Farn-s-Minecraft-legacy-mod/releases/download/AnnoyanceFixBeta/AnnoyanceFixFarnEditionBeta.zip)
