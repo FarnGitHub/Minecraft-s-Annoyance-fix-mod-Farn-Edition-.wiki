@@ -1,8 +1,8 @@
 # Version History
 ## Stair n slab update
 - 2.5 (upcoming)
-- 2.5 RC (upcoming)
-- 2.5 pre 4 (current pre release)
+- 2.5 RC1 (current pre release)
+- 2.5 pre 4
 - 2.5 pre 3
 - 2.5 pre 2
 - 2.5 pre 1
