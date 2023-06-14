@@ -6,11 +6,11 @@
 - 2.5 pre 3
 - 2.5 pre 2
 - 2.5 pre 1
-- Upper Stair placement prototype (unrelease)
+- Upper Stair placement test prototype (unrelease)
 ## Recipe update
 - 2.1.1 (current stable release)
 - 2.1
-- recipe removing prototype (unreleased)
+- recipe remover test prototype (unreleased)
 ## Configuration Update
 - 2.0
 - 2.0 pre 2
