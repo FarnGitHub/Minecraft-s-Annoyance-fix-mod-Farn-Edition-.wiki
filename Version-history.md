@@ -1,5 +1,5 @@
 # Version History
-## upper placement update
+## stair n slab update
 - 2.5 (upcoming)
 - 2.5 RC (upcoming)
 - 2.5 pre 4 (current pre release)
