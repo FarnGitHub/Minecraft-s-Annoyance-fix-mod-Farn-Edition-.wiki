@@ -1,8 +1,8 @@
 # Version History
 ## v2
 ### Stair n' Slab update
-- 2.5 (upcoming)
-- 2.5 RC1 (current pre release)
+- 2.5
+- 2.5 RC1
 - 2.5 pre 4
 - 2.5 pre 3
 - 2.5 pre 2
@@ -17,11 +17,11 @@
 - 2.0 pre 2
 - 2.0 pre 1
 ## v1
-### 1.0 and minor update
+### 1.0
 - 1.1
 - 1.0.5
 - 1.0
-### pre-1.0
+### Beta Version
 - [Boat Mod (Client)](https://github.com/FarnGitHub/Farn-s-Minecraft-legacy-mod/releases/download/AnnoyanceFixBeta/UnnamedBoatMod.zip)
 - [Beta (Client)](https://github.com/FarnGitHub/Farn-s-Minecraft-legacy-mod/releases/download/AnnoyanceFixBeta/AnnoyanceFixFarnEditionBeta.zip)
 - [Beta (Vanilla Server)](https://github.com/FarnGitHub/Farn-s-Minecraft-legacy-mod/releases/download/AnnoyanceFixBeta/AnnoyanceFixFarnEditionServerBeta.zip)
